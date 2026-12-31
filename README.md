@@ -1,20 +1,29 @@
-<h1 align="center">Hi 👋, I'm Nathan Ashenafi</h1>
-<h3 align="center">A passionate programmer from Ethiopia</h3>
-<img align="right" width = "400" src = "https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
+## Hi, I'm Nathan Ashenafi 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=nathan-ashenafi&label=Profile%20views&color=0e75b6&style=flat" alt="nathan-ashenafi" /> </p>
+Computer Science student at **Constructor University** in Bremen, Germany (B.Sc., expected 06/2027), with a minor in Global Economics and Management.
+I build web applications end to end, and I'm currently learning cybersecurity step by step in public.
 
-- 📫 How to reach me **nathanashenafij@gmail.com**
+**Looking for:** a working student role in software development or IT security in Germany.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+### What I've done
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- **Full Stack Developer, Ethiopian Export Market** (07/2025 – 03/2026): built the company's core web platform with React, TypeScript and SQL, from the user interface to the database. The company was selected as a Top 100 startup at Web Summit Lisbon.
+- **Teaching Assistant, Programming in C++, Constructor University** (09/2025 – 12/2025): weekly tutorials for a course of 300+ students; reviewed and debugged 40+ student codebases a week.
+- **Quality Assurance Working Student, mySWOOOP**, Bremen (01/2025 – present): testing device hardware and software before resale and recording results in the JTL-Wawi ERP system.
+- **Implementation Award, Constructor GenAI Hackathon** (BMW Group track, 03/2026).
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=nathan-ashenafi&show_icons=true&locale=en&layout=compact" alt="nathan-ashenafi" /></p>
+### Tech
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=nathan-ashenafi&show_icons=true&locale=en" alt="nathan-ashenafi" /></p>
+- **Languages:** Java · C/C++ · C# · JavaScript · TypeScript · SQL · HTML/CSS
+- **Frameworks and tools:** React · REST APIs · Git and GitHub · Linux and Windows command line
+- **Learning now:** networking (TCP/IP, ports, DNS), Linux, Python for security tools
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=nathan-ashenafi&" alt="nathan-ashenafi" /></p>
+### Current focus
+
+📂 [**cyber-journey**](https://github.com/Nathan-Ashenafi/cyber-journey): my path into cybersecurity, with notes, labs and small tools, one topic at a time. New commits every week.
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/nathanashenafi/) · [nathanashenafij@gmail.com](mailto:nathanashenafij@gmail.com)
+
+English (C1) · German (A2, learning daily) · Amharic
